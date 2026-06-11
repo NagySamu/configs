@@ -1,0 +1,18 @@
+alias li='ls -lah'
+alias up='sudo apt update && sudo apt upgrade'
+alias py='python3'
+alias python='python3'
+alias img='xdg-open'
+
+go() {
+	cd "$1"
+	clear
+	if [ "$1" != "~" ]; then
+		ls -lah --color=never
+	fi
+}
+
+alias cls='clear'
+alias vi='nvim'
+alias pers='go /media/nagysamu/B412FD8312FD4ABE/PERSONAL/prog/'
+PS1='$(pwd)> '

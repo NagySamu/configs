@@ -1,0 +1,35 @@
+go() {
+    clear
+	cd "$1"
+    ls -lahF
+}
+
+viconfig() {
+    go ~/.config/nvim
+    nvim "init.lua"
+}
+
+pro() {
+    cd "$(cat /home/nagysamu/project_path.txt)"
+    vi .
+}
+
+newpro() {
+    rm /home/nagysamu/project_path.txt
+    echo $(pwd) >> /home/nagysamu/project_path.txt
+}
+
+alias li='ls -lahF'
+alias up='sudo apt update && sudo apt upgrade'
+alias py='python3'
+alias python='python3'
+alias img='xdg-open'
+alias cls='clear'
+alias vi='nvim'
+alias pers='go /media/nagysamu/B412FD8312FD4ABE/PERSONAL/'
+alias zshrc="source ~/.zshrc"
+alias shconfig="vi ~/.zsh_settings"
+alias gs="git status"
+
+autoload -U colors && colors
+PROMPT='%F{#72bcdb}%d%f'$'\n''  > ' 

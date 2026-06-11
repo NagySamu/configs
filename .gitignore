@@ -1,0 +1,9 @@
+*
+!.gitignore
+!.bash_settings
+!.bashrc
+!.zsh_settings
+!.zshrc
+!.config/nvim
+!.gitconfig
+!somerandomshit
