@@ -4,6 +4,8 @@
 !.bashrc
 !.zsh_settings
 !.zshrc
-!.config/nvim/
 !.gitconfig
-!somerandomshit
+!.config/
+.config/*
+!.config/nvim/
+!.config/nvim/**
