@@ -10,6 +10,7 @@ viconfig() {
 }
 
 pro() {
+    clear
     cd "$(cat /home/nagysamu/project_path.txt)"
     vi .
 }
