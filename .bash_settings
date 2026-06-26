@@ -16,3 +16,4 @@ alias cls='clear'
 alias vi='nvim'
 alias pers='go /media/nagysamu/B412FD8312FD4ABE/PERSONAL/prog/'
 PS1='$(pwd)> '
+
