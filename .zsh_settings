@@ -11,13 +11,24 @@ viconfig() {
 
 pro() {
     clear
-    cd "$(cat /home/nagysamu/project_path.txt)"
-    vi .
+    go "$(cat /home/nagysamu/project_path.txt)"
 }
 
 newpro() {
     rm /home/nagysamu/project_path.txt
     echo $(pwd) >> /home/nagysamu/project_path.txt
+}
+
+run() {
+    gcc "$1.c" -o "$1"
+    ./"$1"
+    rm "$1"
+}
+
+db() {
+    gcc "$1.c" -o "$1db.out" -g
+    gdb "$1db.out"
+    rm "$1db.out"
 }
 
 alias li='ls -lahF'
@@ -29,7 +40,7 @@ alias cls='clear'
 alias vi='nvim'
 alias pers='go /media/nagysamu/B412FD8312FD4ABE/PERSONAL/'
 alias zshrc="source ~/.zshrc"
-alias shconfig="vi ~/.zsh_settings"
+alias zshconfig="vi ~/.zsh_settings"
 alias gs="git status"
 
 autoload -U colors && colors
