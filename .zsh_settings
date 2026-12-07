@@ -1,3 +1,21 @@
+nvim() {
+    if [[ -z "$NVIM_LISTEN_ADDRESS" || $# -eq 0 ]]; then
+        command nvim "$@"
+        return
+    fi
+
+    local file absolute escaped
+
+    for file in "$@"; do
+        absolute="${file:a}"
+        escaped=${absolute//\'/\'\'}
+
+        command nvim \
+            --server "$NVIM_LISTEN_ADDRESS" \
+            --remote-expr "OpenInEditor('$escaped')"
+    done
+}
+
 go() {
     clear
 	cd "$1"
@@ -20,15 +38,11 @@ newpro() {
 }
 
 run() {
-    gcc "$1.c" -o "$1"
-    ./"$1"
-    rm "$1"
+    python3 /home/nagysamu/prog/run.py $(pwd) $@
 }
 
-db() {
-    gcc "$1.c" -o "$1db.out" -g
-    gdb "$1db.out"
-    rm "$1db.out"
+activate() {
+    source "$(pwd)/venv/bin/activate"
 }
 
 alias li='ls -lahF'
