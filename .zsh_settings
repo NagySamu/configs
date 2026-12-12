@@ -56,6 +56,7 @@ alias pers='go /media/nagysamu/B412FD8312FD4ABE/PERSONAL/'
 alias zshrc="source ~/.zshrc"
 alias zshconfig="vi ~/.zsh_settings"
 alias gs="git status"
+alias em="emacs -nw"
 
 autoload -U colors && colors
 PROMPT='%F{#72bcdb}%d%f'$'\n''  > ' 

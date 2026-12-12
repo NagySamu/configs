@@ -9,6 +9,11 @@ return {
         },
 
         opts = {
+
+            messages = {
+                enabled = false,
+            },
+
             lsp = {
                 -- Let Noice render LSP markdown nicely
                 override = {
